@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Rock Paper Scissors.
+    </title>
+     <link rel="stylesheet"  href = "game.css"> 
+  </head>
+  <body>
+    <div class="container">
+      <h1>
+        Rock Paper Scissors.
+      </h1>
+      <button 
+      onclick="play('Rock');
+      gameCount++ ;
+      console.log(`Game count:${gameCount}`)">
+        Rock
+      </button>
+      <button onclick="play('Paper') ;
+      gameCount++;
+      console.log(`Game count:${gameCount}`)">
+        Paper
+      </button>
+      <button onclick="play('Scissors') ;
+      gameCount++;
+      console.log(`Game count:${gameCount}`)">
+        Scissors
+      </button>
+
+      <p id="score">Wins : Wins  |  Loose : Loose | Tie : Tie</p>
+  
+      <p>
+        <a href="https://rockpaperscissors-ai.vercel.app/">
+          Click here. 
+        </a> to see a fancier version of this project.
+      </p>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+  
